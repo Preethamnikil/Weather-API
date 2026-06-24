@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.app-container{
+    min-height:100vh;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+
+
+.header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:white;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:white;
+    font-size:1rem;
+}
+
+
+
+.search-section{
+    display:flex;
+    gap:5px;
+    margin-bottom:20px;
+}
+
+#search{
+    width:300px;
+    padding:12px;
+
+    border:none;
+    border-radius:10px;
+
+   
+}
+
+#searchbtn{
+    padding:12px 20px;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.search-hint{
+    color:white;
+    margin-bottom:20px;
+}
+
+
+.weather-card{
+
+    width:100%;
+    max-width:550px;
+
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.1);
+
+    color:white;
+}
+
+
+
+.location-section{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.location{
+    margin-bottom:10px;
+}
+
+.date,
+.time{
+    display:block;
+}
+
+
+
+.weather-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    margin-bottom:25px;
+}
+
+.weather-icon{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.temperature{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.weather-condition{
+    font-size:2rem;
+}
+
+
+
+.weather-details{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+.detail-card{
+    flex:2;
+    text-align:center;
+}
+
+.detail-label{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+}
+.detail-label img{
+    width:24px;
+    height:24px;
+    object-fit:contain;
+    vertical-align:middle;
+}
+
+@media(max-width:600px){
+
+    .header h1{
+        font-size:2rem;
+    }
+
+    #search{
+        width:200px;
+    }
+
+    .temperature{
+        font-size:3rem;
+    }
+
+    .weather-details{
+        flex-direction:column;
+    }
+
+}
+.sunny{
+    background-image:url("sunny1.png");
+}
+
+.rainy{
+    background-image:url("rainy.1png");
+}
+
+.cloudy{
+    background-image:url("cloudy.png");
+}
+
+.night{
+    background-image:url("night.png");
+}

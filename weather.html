@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Report</title>
+     <link rel="stylesheet" href="weather.css">
+      <script src="weather.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container sunny">
+
+        
+        <div class="header">
+            <h1>Weather App</h1>
+            <p>Search any city to get weather details</p>
+        </div>
+
+        
+        <div class="search-section">
+
+            <input id="search" type="search" placeholder="Enter City Name">
+
+            <button id="searchbtn"> Search</button>
+
+        </div>
+
+        
+
+        
+        <div class="weather-card">
+
+           
+            <div class="location-section">
+
+                <h2 id="location" class="location">
+                    --
+                </h2>
+
+                <span id="date" class="date">
+                    --
+                </span>
+
+                <span id="time" class="time">
+                    --
+                </span>
+
+            </div>
+
+            
+            <div class="weather-section">
+
+                <div id="weather-icon" class="weather-icon">
+                    🌤️
+                </div>
+
+                <h2 id="temperature" class="temperature">
+                    --
+                </h2>
+
+                <p id="weather-condition" class="weather-condition">
+                    --
+                </p>
+
+            </div>
+
+            
+            <div class="weather-details">
+
+                <div class="detail-card">
+
+                    <span class="detail-label">
+                        <img src="humidity.png" alt="Humidity">Humidity
+                    </span>
+
+                    <span id="humidity-value">
+                        --
+                    </span>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <span class="detail-label">
+                        <img src="wind.png" alt="Wind Speed"> Wind Speed
+                    </span>
+
+                    <span id="windspeed-value">
+                        --
+                    </span>
+
+                </div>
+
+                <div class="detail-card">
+
+                    <span class="detail-label">
+                        <img src="thermometer.png" alt="Feels Like"> Feels Like
+                    </span>
+
+                    <span id="feelslike-value">
+                        --
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
